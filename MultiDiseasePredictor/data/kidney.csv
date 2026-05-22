@@ -1,0 +1,5 @@
+Age,BloodPressure,SpecificGravity,Albumin,Sugar,RBC,BloodGlucoseRandom,BloodUrea,SerumCreatinine,Outcome
+60,80,1.015,1,0,1,150,45,1.2,1
+48,90,1.02,2,1,0,180,60,1.8,1
+55,85,1.01,3,0,1,130,40,1.1,0
+70,95,1.025,0,0,1,140,55,1.4,0
